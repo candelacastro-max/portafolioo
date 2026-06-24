@@ -1,0 +1,6 @@
+{
+  "name": "Candela Castro - Portfolio & Admin",
+  "description": "Portafolio profesional interactivo y panel de administración para gestión de proyectos",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
